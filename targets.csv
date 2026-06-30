@@ -1,0 +1,11 @@
+target_id,location,target_type,data_source,last_verified_days_ago,analyst_count,confidence_score,notes
+T001,33.5731_-7.5898,Military Compound,SIGINT,5,3,92,Verified active command center
+T002,35.6892_51.3890,Vehicle Depot,HUMINT,3,4,88,Multiple sources confirm
+T003,27.1751_78.0421,Communications Tower,SATELLITE,7,2,85,Recent imagery confirms
+T004,33.8869_35.5131,Supply Route,SIGINT,62,1,91,Single analyst flagged
+T005,36.2021_37.1343,Residential Area,HUMINT,45,1,78,Stale and under-reviewed
+T006,29.3759_47.9774,Airfield,SATELLITE,55,2,82,Imagery outdated
+T007,15.5527_32.5324,Weapons Cache,SIGINT,4,3,90,Recently confirmed
+T008,24.6877_46.7219,Command Center,HUMINT,6,4,94,High confidence multiple analysts
+T009,51.5074_-0.1278,Training Facility,SATELLITE,8,3,87,Clean verification
+T010,41.0082_28.9784,Logistics Hub,SIGINT,2,5,96,Strongest entry in database

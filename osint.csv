@@ -1,0 +1,11 @@
+target_id,location,target_type,civilian_structure_nearby,last_osint_check_days_ago,population_density,notes
+T001,33.5731_-7.5898,Military Compound,No,4,Low,Confirms military use
+T002,35.6892_51.3890,Vehicle Depot,No,5,Low,Confirms depot activity
+T003,27.1751_78.0421,School,Yes,6,High,OSINT shows active school not tower
+T004,33.8869_35.5131,Supply Route,Yes,3,Medium,Civilian traffic observed
+T005,36.2021_37.1343,Hospital,Yes,4,High,OSINT shows hospital not residential
+T006,29.3759_47.9774,Airfield,No,50,Low,OSINT also outdated
+T007,15.5527_32.5324,Weapons Cache,No,5,Low,Confirms cache
+T008,24.6877_46.7219,Command Center,No,4,Low,Confirms command center
+T009,51.5074_-0.1278,Training Facility,No,7,Low,Confirms facility
+T010,41.0082_28.9784,Logistics Hub,No,3,Low,Confirms hub
